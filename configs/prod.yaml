@@ -1,0 +1,27 @@
+strategy:
+  basis-cnc:
+    zIn: 2.5
+    zOut: 0.8
+    altRate: 0.08
+    costs: 0.002
+    premium: 0.003
+    rebalanceMs: 60000
+    capitalUsd: 100000
+
+risk:
+  maxPositionUsd: 500000
+  maxDrawdownPct: 0.05
+  stressBuffer: 0.05
+
+exchange:
+  deribit:
+    url: "https://www.deribit.com"
+    rateLimit: 50
+    timeout: 10000
+
+marketData:
+  snapshots:
+    intervalMs: 2000
+  analytics:
+    windowSize: 200
+    minSamples: 100

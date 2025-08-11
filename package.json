@@ -1,0 +1,26 @@
+{
+  "name": "basis-platform",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "migrate": "pnpm --filter @basis/datastore drizzle:push",
+    "start": "turbo run start"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.6",
+    "typescript": "^5.0.0",
+    "@types/node": "^20.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "pnpm": ">=8.0.0"
+  },
+  "packageManager": "pnpm@8.15.0"
+}

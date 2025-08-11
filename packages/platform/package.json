@@ -1,0 +1,23 @@
+{
+  "name": "@basis/platform",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": "./dist/index.js",
+    "./ports/*": "./dist/ports/*.js",
+    "./oms/*": "./dist/oms/*.js",
+    "./risk/*": "./dist/risk/*.js",
+    "./alloc/*": "./dist/alloc/*.js",
+    "./pricing/*": "./dist/pricing/*.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "clean": "rm -rf dist"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0"
+  }
+}
